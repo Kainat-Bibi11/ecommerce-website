@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header class="section-navbar">
+      <div class="container">
+        <div class="navbar_brand">
+            <a href="index.html">
+                 <h1 class="logo">KLM<span>store</span></h1>
+             </a>
+        </div>
+        <nav class="navbar">
+         <ul>
+            <li class="nav-item">
+                <a href="/" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="about.html" class="nav-link">about</a>
+            </li>
+            <li class="nav-item">
+                <a href="product.html" class="nav-link">product</a>
+            </li>
+            <li class="nav-item">
+                <a href="contact.html" class="nav-link">contact</a>
+            </li>
+          
+           <li class="nav-item">
+            <a  class="nav-link  add-to-cart-button" id="cartValue"> 
+                <i class="fa-solid fa-cart-shopping"> 0</i>
+            </a>
+           </li>
+         </ul>
+        </nav>
+       </div>
+    </header>
+
+    <!-- start home section  -->
+     <main> 
+        <section class="section-hero">
+           <div class="container grid grid-two--cols">
+                <div class="section-hero--content">
+                    <p class="hero-subheading"> Discover Your New Favourite Products</p>
+                    <h1 class="hero-heading">
+                        Upgrade your LifeStyle with KLMstore
+                    </h1>
+                    <p class="hero-para">
+                   "Find inspiration, excitement, and joy in our world of products.
+                    Join the KLMstore community where shopping is a delight!"
+                    </p>
+                    <div class="hero-btn">
+                        <a href="product.html" class="btn">Explore Our Products</a>
+                    </div>
+                </div>
+
+                <div class="section-hero-image" data-aos="fade-up" data-aos-delay="600">
+                 <figure>
+                    <img src="./images/hero-image.png" alt="e-commerce store">
+                 </figure>
+                </div>
+           </div>
+            </div>
+        </section>
+     </main>   
+    <!-- end home section  -->
+
+    <!-- start extra product section  -->
+     <section class="section-extra-product">
+         <div class="container grid grid-three--cols">
+          <div class="div-extra grid grid-two--cols">
+            <div class="extra-text">
+                <p>new year sale</p>
+                <h3>get and extra 50% off</h3>
+            <a href="#">show now</a>
+            </div>
+            <div class="extra-img extra-laptop">
+               <img src="./images/laptop.png" alt="">
+            </div>
+          </div>
+          <div class="div-extra grid grid-two--cols">
+            <div class="extra-text">
+                <p>new year sale</p>
+                <h3>get and extra 50% off</h3>
+            <a href="#">show now</a>
+            </div>
+            <div class="extra-img extra-laptop">
+               <img src="./images/book.png" alt="">
+            </div>
+          </div>
+          <div class="div-extra grid grid-two--cols">
+            <div class="extra-text">
+                <p>new year sale</p>
+                <h3>get and extra 50% off</h3>
+            <a href="#">show now</a>
+            </div>
+            <div class="extra-img extra-laptop">
+               <img src="./images/clothes.png" alt="">
+            </div>
+          </div>
+         </div>
+
+     </section>
+     <!-- end extra product section  -->
+     
+    <!-- start policy -->
+    <section class="section-policy">
+            <div class="container grid grid-four--cols">
+                <div class="div-policy">
+                    <div class="icons">
+                        <i class="fa-solid fa-truck"></i>
+                    </div>
+                    <div class="div-policy-text">
+                        <p>Worldwide shipping</p>
+                        <p>on orders above PKR 15,000/-</p>
+                    </div>
+                </div>
+                <div class="div-policy">
+                    <div class="icons">
+                        <i class="fa-solid fa-rotate"></i>
+                    </div>
+                    <div class="div-policy-text">
+                        <p>Easy 30 Day Returns</p>
+                        <p>Each Returns in 7 Days</p>
+                    </div>
+                </div>
+                <div class="div-policy">
+                    <div class="icons">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <div class="div-policy-text">
+                        <p>Satisfaction Guarantee</p>
+                        <p>Risk-free Purchase</p>
+                    </div>
+                </div>
+                <div class="div-policy">
+                    <div class="icons">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <div class="div-policy-text">
+                        <p>Quick Help & Solutions</p>
+                        <p>Always Here to Help</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+     <!-- end policy  -->
+
+     <!-- Start our product section  -->
+      <section class="section-products">
+      <div class="container">
+      <h2 class="section-common-heading">Checkout KLM store</h2>
+       </div>
+       <section class="container">
+        <div id="productContainer"></div>
+       </section>
+      </section>
+      <!-- end our product section  -->
+
+      <!-- start product template section  -->
+            <template id="productTemplate">
+              <div class="cards" id="cardValue">
+                <article class="information [card]">
+                <span class="category"></span>
+                <div class="imageContainer"> <img class="productImage" src="" alt=""></div>
+                <h2 class="productName"></h2>
+                <div class="productRating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                 </div>
+                 <p  class="productDescription"></p>
+                 <div class="productPriceElement">
+                    <p class="productPrice"></p>
+                 </div>
+
+                 <div class="productStockElement">
+                    <p class="productProperty">Total Stock Available:</p>
+                    <p class="productStock"></p>
+                 </div>
+
+                 <div class="productQuantityElement">
+                    <p class="productProperty">Quantity(Pieces)</p>
+                    <div class="stockElement">
+                     <button class="cartIncrement">+</button>
+                     <p class="productQuantity">1</p>
+                     <button class="cartDecrement">-</button>
+                    </div>
+                 </div>
+                 <button class="add-to-cart-button">
+                    <i class="fa-solid fa-cart-shopping"></i> Add To Cart
+                 </button>
+                </article>
+              </div>
+            </template>
+     <!-- end product template section  -->
+
+     <!-- start why choose us section  -->
+           <section class="section-why--choose">
+            <div class="container">
+                <h2 class="section-common--heading">Why choose KLM store</h2>
+                <p class="section-common--subheading">
+                   "Shop Smart, Shop Safe - KLM Store, Your Reliable Choice"
+                </p>
+            </div>
+
+            <div class="container grid grid-three--cols">
+                <!-- left side of the content  -->
+                 <div class="choose-left--div text-align--right" >
+                    <div class="why-choose--div">
+                        <p class="common-text--highlight">1</p>
+                        <h3 class="section-common--title">Quality Products</h3>
+                        <p>Guaranted authenticity, unmatched quality.
+                            Strick quality control measures.
+                            Best producrs, every time.
+                        </p>
+                    </div>
+                    <div class="choose-left--div text-align--right" >
+                        <div class="why-choose--div">
+                            <p class="common-text--highlight">2</p>
+                            <h3 class="section-common--title">Fast and Reliable Delivery</h3>
+                            <p>Get your orders faster than ever.
+                                Specialized logistics partners.
+                                Timely delivery, every time.</p>
+                        </div>
+                        </div>
+                 
+            </div>
+
+                 <!-- center part of image  -->
+                         <div class="chooose-center--div">
+                            <figure>
+                                <img src="./images/shop.png" alt="">
+                            </figure>
+                         </div>
+                  <!-- right side the content  -->
+                  <div class="choose-right--div text-align--left" >
+                    <div class="why-choose--div">
+                        <p class="common-text--highlight">3</p>
+                        <h3 class="section-common--title">Competitive Pricing</h3>
+                        <p>Best prices, every time.
+                            Regular sales and discounts. 
+                            Unbeatable value for money
+                        </p>
+                    </div>
+                    <div class="choose-left--div text-align--right" >
+                        <div class="why-choose--div">
+                            <p class="common-text--highlight">4</p>
+                            <h3 class="section-common--title">Exceptional Customer Service</h3>
+                            <p>Friendly and helpful support.
+                                Quick issue resolution.
+                                Your satisfaction, guaranteed.
+                            </p>
+                        </div>
+                     </div>
+                 </div>
+            </div>
+           </section>
+    <!-- end why choose us section  -->
+
+    <!-- start footer section  -->
+     <footer class="section-footer">
+        <div class="footer-container container">
+            <div class="content_1">
+                <h1 class="logo">KLM<span>store</span></h1>
+                <p>Discover Your New Favourite Products</p>
+            </div>
+            <div class="content_2">
+                <h4>SHOPPING</h4>
+                <a href="#">Computer Store</a>
+                <a href="#">Accessories</a>
+                <a href="#">Books</a>
+                <a href="#">Sales & Discount</a>
+            </div>
+        
+            <div class="content_3">
+                <h4>Experience</h4>
+                <a href="./contact.html">Contact Us</a>
+                <a href="" target="_blank">Payment Method</a>
+                <a href="" target="_blank">Delivery</a>
+                <a href="" target="_blank">Return and Exchange</a>
+            </div>
+            <div class="content_4">
+                <h4>NewsLetter</h4>
+               <p>Be the first to know about new <br> arrivals, sales & promos!</p>
+               <div class="f-mail">
+                <input type="email" placeholder="Your Email" />
+                <i class="bx bx-envelope"></i>
+               </div>
+               <hr/>
+            </div>
+        </div>
+        <div class="f-design">
+              <div class="f-design-txt">
+                <p>Join the KLM store family. Shop Smart, Shop Safe</p>
+              </div>
+        </div>
+     </footer>
+     <!-- end footer section  -->
+
+     <script src="index.js"></script>
+
+</body>
+</html>
